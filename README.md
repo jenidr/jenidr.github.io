@@ -2,7 +2,7 @@
 
 Personal portfolio of a Technical Business Analyst with a background in Quality Analysis, exploring product thinking, developer experience, internal platforms and data-informed decisions.
 
-**Website:** https://jenbn.github.io/
+**Website:** https://jenidr.github.io/
 
 ## About This Website
 
@@ -104,4 +104,4 @@ AI tools have supported aspects of writing, learning, analysis and website devel
 
 Professional experiences and contributions are distinguished from synthetic examples and learning exercises.
 
-See the [AI Use & Transparency page](https://jenbn.github.io/ai-transparency/) for more information.
+See the [AI Use & Transparency page](https://jenidr.github.io/ai-transparency/) for more information.
