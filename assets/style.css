@@ -591,11 +591,143 @@ p {
   font-weight: 600;
 }
 
-/* About page circular portrait container */
+/* --- About page --- */
+
+/* Introduction panel */
+.about-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  align-items: center;
+  gap: 2rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  background: var(--wash);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.about-hero-copy {
+  min-width: 0;
+}
+
+.about-hero h1 {
+  margin: 0 0 1rem;
+}
+
+.about-hero .eyebrow {
+  margin: 0 0 0.5rem;
+}
+
+.about-lead {
+  font-size: 1.125rem;
+  line-height: 1.65;
+  font-weight: 500;
+}
+
+/* Reuses shared portrait image styling */
 .about-portrait {
-  float: right;
-  width: min(220px, 35%);
-  margin: 0.25rem 0 1.5rem 2rem;
+  width: 220px;
+  max-width: 100%;
+  margin: 0;
+  justify-self: center;
+}
+
+/* Areas of professional interest */
+.about-tags,
+.about-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.about-tags {
+  margin: 1.5rem 0;
+}
+
+.about-tags li {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* Main About sections */
+.about-section {
+  margin-top: 3rem;
+}
+
+.about-section h2 {
+  margin-top: 0;
+}
+
+/* Career journey cards */
+.about-journey {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.about-card {
+  min-width: 0;
+  padding: 1.5rem;
+  background: var(--wash);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.about-card h3 {
+  margin: 0.75rem 0;
+}
+
+.about-card p {
+  margin-bottom: 0;
+}
+
+/* Shared About page icons */
+.about-icon {
+  display: block;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  color: var(--accent);
+}
+
+/* Interests outside work */
+.about-interests {
+  margin: 1.5rem 0;
+}
+
+.about-interests li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--wash);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* Closing links */
+.about-connect {
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.about-actions .button-link {
+  margin: 0;
 }
 
 /* Highlighted editorial quotation */
@@ -1211,11 +1343,26 @@ td {
     margin-bottom: 2.5rem;
   }
 
-  /* About page portrait */
+  /* About page */
+  .about-hero {
+    grid-template-columns: 1fr;
+  }
+
   .about-portrait {
-    float: none;
     width: min(220px, 65%);
-    margin: 0 auto 1.5rem;
+    grid-row: 1;
+  }
+
+  .about-journey {
+    grid-template-columns: 1fr;
+  }
+
+  .about-actions {
+    align-items: stretch;
+  }
+
+  .about-actions .button-link {
+    text-align: center;
   }
 }
 
