@@ -9,16 +9,18 @@ permalink: /about/
     <h1 id="about-title">A Little About Me</h1>
 
     <p class="about-lead">
-      I'm curious by nature, a question-asker at heart,
-      and someone who enjoys figuring out how things work
-      — especially when there's a tricky problem to sort out.
+      I enjoy good conversations, discovering new places
+      and trying things I've never done before. I like
+      being around people who see the world differently,
+      and I believe there's always something new to
+      learn from them.
     </p>
 
     <p>
-      I'm a Technical Business Analyst with a background
-      in Quality Analysis, particularly interested in
-      product thinking, developer experience and
-      internal platforms.
+      I'm a <strong>Technical Business Analyst</strong>
+      with a background in Quality Analysis, particularly
+      interested in product thinking, developer experience
+      and internal platforms.
     </p>
 
     <ul class="about-tags" aria-label="Areas of interest">
