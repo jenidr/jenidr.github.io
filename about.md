@@ -29,10 +29,17 @@ permalink: /about/
       <li>Accessibility</li>
     </ul>
 
-    <a class="button-link"
-       href="{{ '/assets/files/Jeni-CV-Portfolio.pdf' | relative_url }}">
-      View my CV (PDF)
-    </a>
+    <div class="about-actions">
+      <a class="button-link"
+        href="{{ '/assets/files/Jeni-CV-Portfolio.pdf' | relative_url }}">
+        View my CV (PDF)
+      </a>
+
+      <a class="button-link article-nav-back"
+        href="https://www.linkedin.com/in/jenifer-deniz-rodriguez/">
+        Connect on LinkedIn
+      </a>
+    </div>
   </div>
 
   <figure class="about-portrait">
@@ -196,27 +203,4 @@ permalink: /about/
     my curiosity. So don't be surprised if something
     completely different makes an appearance too!
   </p>
-</section>
-
-<section class="about-section about-connect"
-         aria-labelledby="connect-title">
-  <h2 id="connect-title">Let's Connect</h2>
-
-  <p>
-    Whether you'd like to exchange ideas, talk about
-    platform teams or simply say hello, I'd love
-    to hear from you.
-  </p>
-
-  <div class="about-actions">
-    <a class="button-link"
-       href="https://www.linkedin.com/in/jenifer-deniz-rodriguez/">
-      Connect on LinkedIn
-    </a>
-
-    <a class="button-link article-nav-back"
-       href="{{ '/case-studies/' | relative_url }}">
-      Explore My Case Studies
-    </a>
-  </div>
 </section>
