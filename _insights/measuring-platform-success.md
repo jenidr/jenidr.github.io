@@ -62,13 +62,13 @@ It reminded me that **a dashboard is only as useful as the data behind it**. Bef
 My experience made me curious about other ways
 to understand whether a platform is delivering value.
 
+I explored additional measurement approaches,
+including those discussed in Neel Shah's
+[*Platform Team Metrics That Actually Matter: Beyond DORA*](https://platformengineering.com/features/platform-team-metrics-that-actually-matter-beyond-dora/).
+
 I haven't implemented the complete measurement
 approach below. These are areas I explored and
 would consider when working with a platform team.
-
-No single measure would give us the full picture,
-but looking at different perspectives together
-could help us ask better questions.
 
 <p class="table-scroll-hint"
    id="platform-metrics-hint" hidden>
@@ -172,9 +172,7 @@ I'd want to investigate a few things:
 
 Bringing these signals together could help us understand whether the problem was related to discoverability, documentation, usability or a missing capability.
 
-From there, the team could decide what to improve and check whether those changes made a difference.
-
-For me, that's where metrics become useful: **when they help us move from identifying a problem to making a better-informed decision.**
+From there, the team could decide what to improve and check whether those changes made a difference. That's where I see the value of metrics: helping teams understand a problem, explore possible improvements and learn from the results.
 
 ## What I'd Take Forward
 
@@ -185,5 +183,3 @@ I'd want to understand not only whether developers are using a capability, but a
 I also learned that reliable data matters, and that numbers become more meaningful when we discuss them with the people behind them.
 
 **For me, the goal isn't to create more dashboards. It's to use what we learn to make better decisions for our users.**
-
-**Further reading:** Neel Shah's [*Platform Team Metrics That Actually Matter: Beyond DORA*](https://platformengineering.com/features/platform-team-metrics-that-actually-matter-beyond-dora/) offers another perspective on evaluating platform value through delivery, adoption, developer experience and operational measures.
