@@ -5,11 +5,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const url = new URL(link.href);
 
     // Only handle external HTTP(S) links.
-    const isWebLink =
-      url.protocol === "https:" || url.protocol === "http:";
+    const isWebLink = url.protocol === "https:" || url.protocol === "http:";
 
-    const isExternal =
-      isWebLink && url.origin !== window.location.origin;
+    const isExternal = isWebLink && url.origin !== window.location.origin;
 
     if (!isExternal) return;
 
@@ -25,9 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // Announce the behaviour to assistive technologies.
-    const descriptions = (
-      link.getAttribute("aria-describedby") || ""
-    )
+    const descriptions = (link.getAttribute("aria-describedby") || "")
       .split(/\s+/)
       .filter(Boolean);
 
@@ -35,9 +31,6 @@ document.addEventListener("DOMContentLoaded", () => {
       descriptions.push("external-link-hint");
     }
 
-    link.setAttribute(
-      "aria-describedby",
-      descriptions.join(" ")
-    );
+    link.setAttribute("aria-describedby", descriptions.join(" "));
   });
 });

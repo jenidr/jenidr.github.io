@@ -87,7 +87,7 @@ workflows, pain points and what users valued.
 | Think of your last interaction with Vault. What was difficult? | Identify pain points through recent experiences. |
 | What worked well? | Identify capabilities worth preserving. |
 
-[Explore the reconstructed interview guide](https://github.com/Jenbn/technical-ba-platform-portfolio/blob/main/02-vault-to-aws-sm-migration/discovery/interview-guide.md)
+[Explore the reconstructed interview guide](https://github.com/jenidr/technical-ba-platform-portfolio/blob/main/02-vault-to-aws-sm-migration/discovery/interview-guide.md)
 
 <figure class="case-artifact">
   <img
@@ -402,7 +402,7 @@ while authorised users would maintain values.
 
   <p>
     <a
-      href="https://github.com/Jenbn/technical-ba-platform-portfolio/blob/main/02-vault-to-aws-sm-migration/work-items/examples/human-secret-value-access.md"
+      href="https://github.com/jenidr/technical-ba-platform-portfolio/blob/main/02-vault-to-aws-sm-migration/work-items/examples/human-secret-value-access.md"
       target="_blank"
       rel="noopener noreferrer">
       View complete user story and acceptance criteria
@@ -411,7 +411,7 @@ while authorised users would maintain values.
 
   <p>
     <a
-      href="https://github.com/Jenbn/technical-ba-platform-portfolio/tree/main/02-vault-to-aws-sm-migration/work-items">
+      href="https://github.com/jenidr/technical-ba-platform-portfolio/tree/main/02-vault-to-aws-sm-migration/work-items">
       Explore additional work-item examples
     </a>
   </p>
@@ -432,7 +432,7 @@ Beyond completing the technical migration, I would evaluate:
 * **Developer experience:** Feedback on usability and self-service.
 * **Migration readiness:** Progress towards retiring Vault.
 
-[Explore proposed migration success metrics](https://github.com/Jenbn/technical-ba-platform-portfolio/tree/main/02-vault-to-aws-sm-migration/migration-evaluation)
+[Explore proposed migration success metrics](https://github.com/jenidr/technical-ba-platform-portfolio/tree/main/02-vault-to-aws-sm-migration/migration-evaluation)
 
 ### Key Takeaway
 

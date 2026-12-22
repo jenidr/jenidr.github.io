@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return heading ? { link, heading } : null;
     })
     .filter(Boolean);
-  
+
   // Open the disclosure belonging to a selected TOC section.
   let selectedByClick = null;
 
@@ -41,7 +41,6 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   });
-
 
   // Highlight exactly one TOC link.
   function setActiveSection(current) {
@@ -92,9 +91,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     for (const section of sections) {
-      if (
-        section.heading.getBoundingClientRect().top <= readingPosition
-      ) {
+      if (section.heading.getBoundingClientRect().top <= readingPosition) {
         current = section;
       } else {
         break;
@@ -103,7 +100,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     return current;
   }
-
 
   function updateActiveSection() {
     if (!desktop.matches) {
@@ -176,24 +172,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Preserve scroll-based highlighting.
   window.addEventListener("scroll", scheduleActiveUpdate, {
-    passive: true
+    passive: true,
   });
 
   window.addEventListener("resize", scheduleActiveUpdate);
 
-
-// Resume automatic section tracking after manual navigation.
-function resumeScrollTracking() {
-  selectedByClick = null;
-  scheduleActiveUpdate();
-}
+  // Resume automatic section tracking after manual navigation.
+  function resumeScrollTracking() {
+    selectedByClick = null;
+    scheduleActiveUpdate();
+  }
 
   window.addEventListener("wheel", resumeScrollTracking, {
-    passive: true
+    passive: true,
   });
 
   window.addEventListener("touchstart", resumeScrollTracking, {
-    passive: true
+    passive: true,
   });
 
   window.addEventListener("pointerdown", (event) => {
@@ -210,7 +205,7 @@ function resumeScrollTracking() {
       "PageDown",
       "Home",
       "End",
-      " "
+      " ",
     ];
 
     if (scrollKeys.includes(event.key)) {
@@ -222,5 +217,5 @@ function resumeScrollTracking() {
 
   document.documentElement.classList.add("toc-enhanced");
 
-    updateTocPosition();
-  });
+  updateTocPosition();
+});
