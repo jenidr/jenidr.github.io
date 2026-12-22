@@ -38,35 +38,24 @@ I explored it afterwards as an independent learning exercise,
 using synthetic delivery data for a fictional platform team
 called **Team Aqueduct**.
 
-I wanted to understand how a BA or PO could use forecasting
-to discuss scope, delivery dates and uncertainty without
-turning an estimate into a promise.
+I wanted to see how this approach could help a BA or PO have more informed planning conversations.
 
 ## How Many? — Forecasting Scope
 
 **The question:** How many work items could the team
 complete within a six-sprint Program Increment (PI)?
 
-I used Monte Carlo simulation to generate 1,000 possible
-PI outcomes based on synthetic throughput observations.
-
-In my saved results:
-
-* Completing **at least 50 items** occurred in **87.5%**
-  of simulated PIs.
-* Completing **at least 54 items** occurred in **51.4%**
-  of simulated PIs.
+I ran 1,000 simulations using synthetic throughput observations to explore how the likelihood of meeting a scope target changed as that target increased.
 
 <figure class="case-artifact monte-carlo-figure">
   <img
-    src="{{ '/assets/images/monte-carlo/how-many.png' | relative_url }}"
-    alt="Bar chart showing the share of simulations
-    completing at least each target: 47 items (96.3%),
-    50 items (87.5%), 52 items (72.1%) and 54 items
-    (51.4%). Higher scope targets have lower
-    simulated success rates."
-    width="850"
-    height="500">
+    src="{{ '/assets/images/monte-carlo/how-many.svg' | relative_url }}"
+    alt="Horizontal bar chart of 1,000 simulations using
+    synthetic data. At least 47 items were completed in
+    96.3% of runs, 50 in 87.5%, 52 in 72.1%, and 54
+    in 51.4%. Higher targets have lower success rates."
+    width="1047"
+    height="576">
 
   <figcaption>
     Percentage of 1,000 simulated PIs meeting or
@@ -75,17 +64,11 @@ In my saved results:
   </figcaption>
 </figure>
 
-What interested me was how differently these results
-could shape a planning discussion.
+Each percentage represents the share of simulations that completed **at least** that number of items, not exactly that number. For example, the 87.5% result includes all runs that completed 50 or more items.
 
-A target of 54 items might be worth exploring, but it
-comes with considerably more uncertainty than a target
-of 50 items.
+This creates a useful planning trade-off. A target of 54 items might be achievable, but the simulations suggest considerably more uncertainty than planning for 50.
 
-Rather than asking the team to commit to a single number,
-a PO could use these scenarios to discuss priorities,
-scope flexibility and the level of delivery risk everyone
-is willing to accept.
+A PO could use these scenarios to discuss priorities, scope flexibility and how much delivery risk the team and stakeholders are comfortable accepting.
 
 ## When? — Forecasting a Delivery Window
 
@@ -94,8 +77,8 @@ to complete a backlog of 60 work items?
 
 In my recorded simulation:
 
-- Completion by **Sprint 7** occurred in **85.1%** of runs.
-- Completion by **Sprint 8** occurred in **99.9%** of runs.
+* Completion by **Sprint 7** occurred in **85.1%** of runs.
+* Completion by **Sprint 8** occurred in **99.9%** of runs.
 
 <figure class="case-artifact monte-carlo-figure">
   <img
@@ -110,19 +93,9 @@ In my recorded simulation:
   </figcaption>
 </figure>
 
-This offers a different way to talk about delivery dates.
+Instead of saying, "We'll finish in Sprint 7," I could explain that Sprint 7 is one possible planning target, while Sprint 8 offers a more conservative delivery window under the model's assumptions.
 
-Instead of saying, "We'll finish in Sprint 7," I could
-explain that Sprint 7 represents one possible planning
-target, while Sprint 8 offers a more conservative window
-under the model's assumptions.
-
-Neither outcome is guaranteed. These are simulated
-frequencies from a synthetic dataset, not validated
-probabilities for a real delivery team.
-
-The percentages may also change when the simulation
-is recalculated.
+Neither date is guaranteed. These are results from a synthetic simulation, not validated predictions for a real team. The percentages may also change when the simulation is recalculated.
 
 ## How I'd Use This in Planning
 
@@ -133,11 +106,11 @@ replace team judgement.
 For example, during PI Planning or roadmap discussions,
 I could use the forecasts to:
 
-- Compare different scope and delivery-date options.
-- Make assumptions and uncertainty visible to stakeholders.
-- Discuss what could be prioritised or deferred.
-- Revisit forecasts when capacity, work mix or dependencies change.
-- Compare predictions with actual outcomes over time.
+* Compare different scope and delivery-date options.
+* Make assumptions and uncertainty visible to stakeholders.
+* Discuss what could be prioritised or deferred.
+* Revisit forecasts when capacity, work mix or dependencies change.
+* Compare predictions with actual outcomes over time.
 
 I would also want to understand the quality of the
 historical data before relying on the results.
@@ -150,7 +123,7 @@ to the work ahead.
 predicting the future perfectly. It's about making
 better decisions while acknowledging uncertainty.**
 
-## Exploring the Model and Its Limitations
+## Behind the Simulations
 
 The exercise helped me understand the questions behind
 Monte Carlo forecasting, but its results have important
@@ -174,8 +147,8 @@ and one innovation week.
 
 To reflect that difference, I used two sampling pools:
 
-- **20 regular-sprint observations**
-- **Four Sprint 6 observations**
+* **20 regular-sprint observations**
+* **Four Sprint 6 observations**
 
 I ran **1,000 simulations** for each forecasting question.
 
@@ -284,8 +257,8 @@ The workbook contains the synthetic dataset,
 flow-metric calculations, visualisations and
 Monte Carlo simulations.
 
-- [Explore the analysis in Google Sheets](https://docs.google.com/spreadsheets/d/1PH6bDGx60KW_-77tscZUf3W54xKOBAM4CkPxAl1xB3I/edit?usp=sharing)
-- [View the Excel workbook on GitHub](https://github.com/jenidr/technical-ba-platform-portfolio/blob/main/03-flow-metrics-forecasting/data/team_aqueduct_metrics.xlsx)
+* [Explore the analysis in Google Sheets](https://docs.google.com/spreadsheets/d/1PH6bDGx60KW_-77tscZUf3W54xKOBAM4CkPxAl1xB3I/edit?usp=sharing)
+* [View the Excel workbook on GitHub](https://github.com/jenidr/technical-ba-platform-portfolio/blob/main/03-flow-metrics-forecasting/data/team_aqueduct_metrics.xlsx)
 
 ### AI Use and Limitations
 
